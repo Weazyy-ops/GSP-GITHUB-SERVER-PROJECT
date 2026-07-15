@@ -1,0 +1,15 @@
+Jul 06 05:40:56.212 mcserver: START: PASS: Started LinuxGSM
+Jul 06 05:40:56.320 mcserver: START: PASS: Started LinuxGSM
+Jul 06 05:40:56.342 mcserver: START: INFO: LinuxGSM version: v26.1.0
+Jul 06 05:40:56.346 mcserver: START: PASS: core_exit.sh exiting with code: 0
+Jul 06 05:41:15.061 mcserver: CORE: PASS: Using cached IP as public IP address
+Jul 06 05:41:18.266 mcserver: START: PASS: Using cached IP as public IP address
+Jul 06 05:41:20.826 mcserver: START: ERROR: LinuxGSM is already running
+Jul 06 05:41:20.841 mcserver: START: INFO: LinuxGSM version: v26.1.0
+Jul 06 05:41:20.844 mcserver: START: ERROR: core_exit.sh exiting with code: 2
+Jul 06 05:41:53.784 mcserver: CORE: PASS: Using cached IP as public IP address
+Jul 06 05:41:54.450 mcserver: CORE: PASS: Downloading command_console.sh...
+Jul 06 05:41:58.895 mcserver: CONSOLE: ERROR: Failed to access: Server not running
+Jul 06 05:42:02.394 mcserver: START: PASS: Using cached IP as public IP address
+Jul 06 05:42:03.636 mcserver: START: PASS: Using cached IP as public IP address
+Jul 06 05:42:04.284 mcserver: START: INFO: Rotating log files

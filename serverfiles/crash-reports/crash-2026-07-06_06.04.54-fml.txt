@@ -1,0 +1,123 @@
+---- Minecraft Crash Report ----
+// This is a token for 1 free hug. Redeem at your nearest Mojangsta: [~~HUG~~]
+
+Time: 2026-07-06 06:04:54
+Description: Mod loading failures have occurred; consult the issue messages for more details
+
+net.neoforged.neoforge.logging.CrashReportExtender$ModLoadingCrashException: Mod loading has failed
+
+
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
+
+-- Mod loading issue for: betterfortresses --
+Details:
+	Mod file: /workspaces/GSP-GITHUB-SERVER-PROJECT/serverfiles/mods/YungsBetterNetherFortresses-1.21.1-NeoForge-3.1.5.jar
+	Failure message: Mod betterfortresses requires yungsapi 1.21.1-NeoForge-5.1.4 or above
+		Currently, yungsapi is not installed
+		
+	Mod version: 1.21.1-NeoForge-3.1.5
+	Mod issues URL: https://github.com/yungnickyoung/YUNGs-Better-Fortresses/issues
+	Exception message: <No associated exception found>
+
+-- Mod loading issue for: yungsextras --
+Details:
+	Mod file: /workspaces/GSP-GITHUB-SERVER-PROJECT/serverfiles/mods/YungsExtras-1.21.1-NeoForge-5.1.1.jar
+	Failure message: Mod yungsextras requires yungsapi 1.21.1-NeoForge-5.1.2 or above
+		Currently, yungsapi is not installed
+		
+	Mod version: 1.21.1-NeoForge-5.1.1
+	Mod issues URL: https://github.com/yungnickyoung/YUNGs-Extras/issues
+	Exception message: <No associated exception found>
+
+-- Mod loading issue for: yungsbridges --
+Details:
+	Mod file: /workspaces/GSP-GITHUB-SERVER-PROJECT/serverfiles/mods/YungsBridges-1.21.1-NeoForge-5.1.1.jar
+	Failure message: Mod yungsbridges requires yungsapi 1.21.1-NeoForge-5.1.2 or above
+		Currently, yungsapi is not installed
+		
+	Mod version: 1.21.1-NeoForge-5.1.1
+	Mod issues URL: https://github.com/yungnickyoung/YUNGs-Bridges/issues
+	Exception message: <No associated exception found>
+
+-- Mod loading issue for: bettercaves --
+Details:
+	Mod file: /workspaces/GSP-GITHUB-SERVER-PROJECT/serverfiles/mods/YungsBetterCaves-1.21.1-NeoForge-3.1.4.jar
+	Failure message: Mod bettercaves requires yungsapi 1.21.1-NeoForge-5.1.5 or above
+		Currently, yungsapi is not installed
+		
+	Mod version: 1.21.1-NeoForge-3.1.4
+	Mod issues URL: https://github.com/yungnickyoung/YUNGs-Better-Caves/issues
+	Exception message: <No associated exception found>
+
+-- Mod loading issue for: betterstrongholds --
+Details:
+	Mod file: /workspaces/GSP-GITHUB-SERVER-PROJECT/serverfiles/mods/YungsBetterStrongholds-1.21.1-NeoForge-5.1.3.jar
+	Failure message: Mod betterstrongholds requires yungsapi 1.21.1-NeoForge-5.1.4 or above
+		Currently, yungsapi is not installed
+		
+	Mod version: 1.21.1-NeoForge-5.1.3
+	Mod issues URL: https://github.com/yungnickyoung/YUNGs-Better-Strongholds/issues
+	Exception message: <No associated exception found>
+
+-- Mod loading issue for: betterdungeons --
+Details:
+	Mod file: /workspaces/GSP-GITHUB-SERVER-PROJECT/serverfiles/mods/YungsBetterDungeons-1.21.1-NeoForge-5.1.4.jar
+	Failure message: Mod betterdungeons requires yungsapi 1.21.1-NeoForge-5.1.3 or above
+		Currently, yungsapi is not installed
+		
+	Mod version: 1.21.1-NeoForge-5.1.4
+	Mod issues URL: https://github.com/yungnickyoung/YUNGs-Better-Dungeons/issues
+	Exception message: <No associated exception found>
+
+-- System Details --
+Details:
+	Minecraft Version: 1.21.1
+	Minecraft Version ID: 1.21.1
+	Operating System: Linux (amd64) version 6.8.0-1052-azure
+	Java Version: 21.0.11, Ubuntu
+	Java VM Version: OpenJDK 64-Bit Server VM (mixed mode, sharing), Ubuntu
+	Memory: 329495552 bytes (314 MiB) / 731906048 bytes (698 MiB) up to 4194304000 bytes (4000 MiB)
+	CPUs: 4
+	Processor Vendor: AuthenticAMD
+	Processor Name: AMD EPYC 9V74 80-Core Processor
+	Identifier: AuthenticAMD Family 25 Model 17 Stepping 1
+	Microarchitecture: Zen 3
+	Frequency (GHz): -0.00
+	Number of physical packages: 1
+	Number of physical CPUs: 2
+	Number of logical CPUs: 4
+	Graphics card #0 name: unknown
+	Graphics card #0 vendor: unknown
+	Graphics card #0 VRAM (MiB): 0.00
+	Graphics card #0 deviceId: unknown
+	Graphics card #0 versionInfo: unknown
+	Virtual memory max (MiB): 7997.93
+	Virtual memory used (MiB): 3584.88
+	Swap memory total (MiB): 0.00
+	Swap memory used (MiB): 0.00
+	Space in storage for jna.tmpdir (MiB): <path not set>
+	Space in storage for org.lwjgl.system.SharedLibraryExtractPath (MiB): <path not set>
+	Space in storage for io.netty.native.workdir (MiB): <path not set>
+	Space in storage for java.io.tmpdir (MiB): available: 111255.91, total: 120377.56
+	Space in storage for workdir (MiB): available: 19383.04, total: 32077.81
+	JVM Flags: 0 total; 
+	ModLauncher: 11.0.5+main.901c6ea8
+	ModLauncher launch target: forgeserver
+	ModLauncher services: 
+		sponge-mixin-0.15.2+mixin.0.8.7.jar mixin PLUGINSERVICE 
+		loader-4.0.42.jar slf4jfixer PLUGINSERVICE 
+		loader-4.0.42.jar runtime_enum_extender PLUGINSERVICE 
+		at-modlauncher-10.0.1.jar accesstransformer PLUGINSERVICE 
+		loader-4.0.42.jar runtimedistcleaner PLUGINSERVICE 
+		modlauncher-11.0.5.jar mixin TRANSFORMATIONSERVICE 
+		modlauncher-11.0.5.jar fml TRANSFORMATIONSERVICE 
+	FML Language Providers: 
+		kotlinforforge@5.12.0
+		__fabric_loader_bootstrap@2.5.68+0.18.4+1.21.1
+		javafml@4.0
+		lowcodefml@4.0
+		minecraft@4.0
+	Mod List: 
+		server-1.21.1-20240808.144430-srg.jar             |Minecraft                     |minecraft                     |1.21.1              |Manifest: NOSIGNATURE
+		neoforge-21.1.219-universal.jar                   |NeoForge                      |neoforge                      |21.1.219            |Manifest: NOSIGNATURE

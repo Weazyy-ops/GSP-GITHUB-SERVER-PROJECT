@@ -1,0 +1,9 @@
+Jul 06 05:42:05.481 mcserver: START: PASS: Started LinuxGSM
+Jul 06 05:42:05.591 mcserver: START: PASS: Started LinuxGSM
+Jul 06 05:42:05.621 mcserver: CONSOLE: INFO: LinuxGSM version: v26.1.0
+Jul 06 05:42:05.624 mcserver: CONSOLE: PASS: core_exit.sh exiting with code: 0
+Jul 06 05:42:16.263 mcserver: CORE: PASS: Using cached IP as public IP address
+Jul 06 05:42:20.153 mcserver: CONSOLE: PASS: Console accessed
+Jul 06 05:42:27.749 mcserver: CONSOLE: PASS: Console closed
+Jul 06 05:42:27.758 mcserver: CONSOLE: INFO: LinuxGSM version: v26.1.0
+Jul 06 05:42:27.761 mcserver: CONSOLE: PASS: core_exit.sh exiting with code: 0
